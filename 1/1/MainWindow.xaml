@@ -8,6 +8,7 @@
         Title="MainWindow" Height="450" Width="800">
     <Grid>
         <TextBox HorizontalAlignment="Left" Margin="384,179,0,0" TextWrapping="Wrap" Text="ola mundo" VerticalAlignment="Top" Width="120"/>
+        <CheckBox Content="CheckBox" HorizontalAlignment="Left" Margin="384,0,0,0" VerticalAlignment="Center" RenderTransformOrigin="-0.527,-1.166"/>
 
     </Grid>
 </Window>
